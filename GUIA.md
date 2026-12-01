@@ -1,5 +1,7 @@
 # Guia de Teste SSH
 
+[Arquivo visual com legendas](docs/arquivo-visual.md)
+
 **Estado:** Repositório de teste.
 
 Área de teste da ligação SSH ao próprio GitHub.
